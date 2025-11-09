@@ -1,0 +1,4 @@
+message "this is english!"
+comment// comment!!
+set var to 2
+message var

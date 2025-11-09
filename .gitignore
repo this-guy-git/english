@@ -1,0 +1,8 @@
+# Binaries
+*.exe
+bin/
+
+# Extension stuff
+node_modules
+*.vsix
+.vscode

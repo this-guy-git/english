@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "English",
+  "scopeName": "source.english",
+  "patterns": [
+    {
+      "match": "\\b(set|if|else|while|message|input|with|to|plus|sub|times|div|is|not|and|or)\\b",
+      "name": "keyword.control.english"
+    },
+    {
+      "match": "\".*?\"",
+      "name": "string.quoted.double.english"
+    },
+    {
+      "match": "\\b[0-9]+\\b",
+      "name": "constant.numeric.english"
+    },
+    {
+      "match": "comment//.*$",
+      "name": "comment.line.double-slash.english"
+    },
+    {
+      "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b",
+      "name": "variable.other.english"
+    }
+  ],
+  "repository": {}
+}

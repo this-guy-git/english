@@ -1,0 +1,66 @@
+{
+  "name": "english",
+  "displayName": "English",
+  "version": "0.1.1",
+  "publisher": "tgl",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/this-guy-git/english"
+  },
+  "icon": "english.png",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "files": [
+  "out/**",
+  "bin/**",
+  "bin/english.exe",
+  "english.png",
+  "syntaxes/**",
+  "language-configuration.json",
+  "package.json",
+  "README.md"
+],
+  "main": "./out/extension.js",
+  "activationEvents": ["onLanguage:english", "onCommand:english.run"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "english",
+        "aliases": ["English"],
+        "extensions": [".english"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "english",
+        "scopeName": "source.english",
+        "path": "./syntaxes/english.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "english.run",
+        "title": "▶ Run with English"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "when": "resourceLangId == english",
+          "command": "english.run",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.70.0",
+    "typescript": "^4.7.4"
+  },
+  "scripts": {
+    "compile": "tsc -p ./"
+  }
+}

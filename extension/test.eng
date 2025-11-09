@@ -1,0 +1,3 @@
+comment// hello
+set x to 15
+message x
